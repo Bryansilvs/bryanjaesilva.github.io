@@ -1,0 +1,526 @@
+/* Basic settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffdf7;
+    color: #292929;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+
+/* Navigation */
+
+header {
+    width: 100%;
+    background: #fffdf7;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a47b42;
+}
+
+
+/* Home */
+
+.home {
+    min-height: 88vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.home-content {
+    max-width: 800px;
+}
+
+.small-text {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #a47b42;
+    margin-bottom: 25px;
+}
+
+.home h1 {
+    font-size: clamp(42px, 7vw, 78px);
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.home h1 span {
+    color: #a47b42;
+}
+
+.home h2 {
+    font-size: 23px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.intro {
+    max-width: 650px;
+    margin: auto;
+    margin-bottom: 30px;
+    color: #777;
+    line-height: 1.8;
+}
+
+
+/* Home buttons */
+
+.home-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.main-button,
+.outline-button {
+    display: inline-block;
+    padding: 13px 23px;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.main-button {
+    background: #292929;
+    color: white;
+}
+
+.main-button:hover {
+    background: #a47b42;
+    transform: translateY(-3px);
+}
+
+.outline-button {
+    border: 1px solid #292929;
+}
+
+.outline-button:hover {
+    background: #292929;
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* General sections */
+
+.section {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 100px 0;
+}
+
+.section-title {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.section-title > p:first-child {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #a47b42;
+    margin-bottom: 10px;
+}
+
+.section-title h2 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.section-title > p:last-child {
+    color: #777;
+    line-height: 1.7;
+}
+
+
+/* About */
+
+.about-container {
+    display: grid;
+    grid-template-columns: 330px 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.about-picture {
+    background: #eee8d9;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.about-picture img {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.about-text p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 17px;
+}
+
+
+/* About information */
+
+.info-box {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.info-box div {
+    background: #f5f0e6;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.info-box b {
+    font-size: 11px;
+    color: #a47b42;
+}
+
+.info-box p {
+    font-size: 13px;
+    color: #333;
+    margin: 4px 0 0;
+}
+
+
+/* What I'm learning */
+
+.learning-section {
+    background: #f5f0e6;
+    max-width: none;
+    width: 100%;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+.learning-container {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.learning-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #eee6d8;
+    transition: 0.3s;
+}
+
+.learning-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.card-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    background: #eee8d9;
+    color: #a47b42;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.learning-card h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.learning-card p {
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* Activities */
+
+.activity-card {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    background: white;
+    border: 1px solid #eee6d8;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.activity-image {
+    background: #eee8d9;
+    min-height: 330px;
+}
+
+.activity-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.activity-info {
+    padding: 35px;
+}
+
+.activity-type {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #a47b42;
+    margin-bottom: 8px;
+}
+
+.activity-info h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.activity-info p {
+    color: #777;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.activity-date {
+    display: inline-block;
+    background: #f5f0e6;
+    color: #a47b42;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+
+/* Skills */
+
+.skills-section {
+    background: #fffdf7;
+}
+
+.skills-container {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    background: white;
+    border: 1px solid #eee6d8;
+    border-radius: 10px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.skill-card h3 {
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.skill-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* Contact */
+
+.contact {
+    padding: 100px 20px;
+    background: #f5f0e6;
+    text-align: center;
+}
+
+.contact-container {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.contact-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.contact-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    background: #eee8d9;
+    color: #a47b42;
+    border-radius: 50%;
+}
+
+.contact-card h3 {
+    font-size: 15px;
+}
+
+.contact-card p {
+    color: #888;
+    font-size: 12px;
+}
+
+.footer-text {
+    margin-top: 55px;
+    color: #999;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 800px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home {
+        min-height: 80vh;
+    }
+
+    .home h1 {
+        font-size: 48px;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-picture {
+        max-width: 300px;
+        margin: auto;
+    }
+
+    .info-box {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-container {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-card {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-image {
+        min-height: 250px;
+    }
+
+    .activity-info {
+        padding: 25px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+}
